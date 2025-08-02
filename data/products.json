@@ -1,0 +1,514 @@
+{
+  "products": [
+    {
+      "id": "prod_001",
+      "title": "Sony WH-1000XM4 Wireless Headphones",
+      "description": "Industry-leading noise canceling wireless headphones with 30-hour battery life and exceptional sound quality",
+      "price": {
+        "current": 349.99,
+        "original": 399.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.8,
+        "count": 1247
+      },
+      "specifications": {
+        "batteryLife": "30 hours",
+        "noiseCancellation": "Yes",
+        "bluetooth": "5.0",
+        "weight": "254g",
+        "connectivity": "Bluetooth, NFC, 3.5mm jack",
+        "features": ["Touch Controls", "Quick Attention", "Ambient Sound Control"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 45,
+        "shipping": "Free 2-day shipping"
+      },
+      "category": "Electronics",
+      "brand": "Sony",
+      "tags": ["wireless", "noise-canceling", "bluetooth", "premium"]
+    },
+    {
+      "id": "prod_002",
+      "title": "Apple AirPods Pro (2nd Generation)",
+      "description": "Active noise cancellation, Transparency mode, and spatial audio for an immersive listening experience",
+      "price": {
+        "current": 249.99,
+        "original": 249.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.7,
+        "count": 892
+      },
+      "specifications": {
+        "batteryLife": "6 hours",
+        "noiseCancellation": "Yes",
+        "bluetooth": "5.0",
+        "weight": "5.4g per earbud",
+        "connectivity": "Bluetooth, Lightning",
+        "features": ["Spatial Audio", "Adaptive EQ", "Sweat and Water Resistant"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 120,
+        "shipping": "Free next-day shipping"
+      },
+      "category": "Electronics",
+      "brand": "Apple",
+      "tags": ["wireless", "noise-canceling", "bluetooth", "premium"]
+    },
+    {
+      "id": "prod_003",
+      "title": "Samsung Galaxy Buds2 Pro",
+      "description": "Premium wireless earbuds with intelligent active noise cancellation and 360 audio",
+      "price": {
+        "current": 229.99,
+        "original": 229.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.6,
+        "count": 567
+      },
+      "specifications": {
+        "batteryLife": "5 hours",
+        "noiseCancellation": "Yes",
+        "bluetooth": "5.3",
+        "weight": "5.5g per earbud",
+        "connectivity": "Bluetooth, USB-C",
+        "features": ["360 Audio", "Voice Detect", "IPX7 Water Resistance"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 78,
+        "shipping": "Free 2-day shipping"
+      },
+      "category": "Electronics",
+      "brand": "Samsung",
+      "tags": ["wireless", "noise-canceling", "bluetooth", "premium"]
+    },
+    {
+      "id": "prod_004",
+      "title": "Bose QuietComfort 45",
+      "description": "Premium wireless headphones with world-class noise cancellation and all-day comfort",
+      "price": {
+        "current": 329.99,
+        "original": 329.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.7,
+        "count": 892
+      },
+      "specifications": {
+        "batteryLife": "24 hours",
+        "noiseCancellation": "Yes",
+        "bluetooth": "5.1",
+        "weight": "240g",
+        "connectivity": "Bluetooth, 3.5mm jack",
+        "features": ["Acoustic Noise Cancelling", "TriPort acoustic architecture", "Touch controls"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 32,
+        "shipping": "Free 2-day shipping"
+      },
+      "category": "Electronics",
+      "brand": "Bose",
+      "tags": ["wireless", "noise-canceling", "bluetooth", "premium"]
+    },
+    {
+      "id": "prod_005",
+      "title": "JBL Flip 6 Portable Bluetooth Speaker",
+      "description": "Waterproof portable speaker with powerful bass and 12 hours of playtime",
+      "price": {
+        "current": 129.99,
+        "original": 149.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.5,
+        "count": 445
+      },
+      "specifications": {
+        "batteryLife": "12 hours",
+        "waterproof": "IP67",
+        "bluetooth": "5.1",
+        "weight": "550g",
+        "connectivity": "Bluetooth, USB-C",
+        "features": ["PartyBoost", "JBL Bass Radiator", "Dual Passive Radiators"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 89,
+        "shipping": "Free shipping"
+      },
+      "category": "Electronics",
+      "brand": "JBL",
+      "tags": ["portable", "bluetooth", "waterproof", "speaker"]
+    },
+    {
+      "id": "prod_006",
+      "title": "Nike Air Max 270",
+      "description": "Comfortable running shoes with visible Air unit for maximum cushioning",
+      "price": {
+        "current": 150.00,
+        "original": 150.00,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.4,
+        "count": 1234
+      },
+      "specifications": {
+        "material": "Mesh and synthetic",
+        "sole": "Rubber",
+        "weight": "300g",
+        "features": ["Breathable mesh", "Foam midsole", "Rubber outsole"],
+        "sizes": ["7", "8", "9", "10", "11", "12"],
+        "colors": ["Black", "White", "Red", "Blue"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 156,
+        "shipping": "Free shipping"
+      },
+      "category": "Sports",
+      "brand": "Nike",
+      "tags": ["running", "comfortable", "athletic", "casual"]
+    },
+    {
+      "id": "prod_007",
+      "title": "Adidas Ultraboost 22",
+      "description": "Premium running shoes with responsive Boost midsole and Primeknit upper",
+      "price": {
+        "current": 190.00,
+        "original": 220.00,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.6,
+        "count": 892
+      },
+      "specifications": {
+        "material": "Primeknit",
+        "sole": "Continental rubber",
+        "weight": "310g",
+        "features": ["Boost midsole", "Primeknit upper", "Continental outsole"],
+        "sizes": ["7", "8", "9", "10", "11", "12"],
+        "colors": ["Black", "White", "Blue", "Red"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 89,
+        "shipping": "Free shipping"
+      },
+      "category": "Sports",
+      "brand": "Adidas",
+      "tags": ["running", "comfortable", "athletic", "premium"]
+    },
+    {
+      "id": "prod_008",
+      "title": "MacBook Air M2",
+      "description": "Ultra-thin laptop with Apple M2 chip, all-day battery life, and stunning Retina display",
+      "price": {
+        "current": 1199.99,
+        "original": 1199.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.9,
+        "count": 567
+      },
+      "specifications": {
+        "processor": "Apple M2",
+        "memory": "8GB unified memory",
+        "storage": "256GB SSD",
+        "display": "13.6-inch Liquid Retina",
+        "battery": "Up to 18 hours",
+        "features": ["Touch ID", "Force Touch trackpad", "Two Thunderbolt ports"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 23,
+        "shipping": "Free next-day shipping"
+      },
+      "category": "Electronics",
+      "brand": "Apple",
+      "tags": ["laptop", "premium", "portable", "powerful"]
+    },
+    {
+      "id": "prod_009",
+      "title": "Dell XPS 13 Plus",
+      "description": "Premium ultrabook with 13th Gen Intel processors, InfinityEdge display, and sleek design",
+      "price": {
+        "current": 1299.99,
+        "original": 1499.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.7,
+        "count": 234
+      },
+      "specifications": {
+        "processor": "13th Gen Intel Core i7",
+        "memory": "16GB LPDDR5",
+        "storage": "512GB PCIe SSD",
+        "display": "13.4-inch 4K OLED",
+        "battery": "Up to 12 hours",
+        "features": ["InfinityEdge display", "Backlit keyboard", "Thunderbolt 4"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 15,
+        "shipping": "Free 2-day shipping"
+      },
+      "category": "Electronics",
+      "brand": "Dell",
+      "tags": ["laptop", "premium", "portable", "powerful"]
+    },
+    {
+      "id": "prod_010",
+      "title": "iPhone 15 Pro",
+      "description": "Latest iPhone with A17 Pro chip, titanium design, and advanced camera system",
+      "price": {
+        "current": 999.99,
+        "original": 999.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.8,
+        "count": 1234
+      },
+      "specifications": {
+        "processor": "A17 Pro chip",
+        "storage": "128GB",
+        "display": "6.1-inch Super Retina XDR",
+        "camera": "48MP Main, 12MP Ultra Wide, 12MP Telephoto",
+        "battery": "Up to 23 hours",
+        "features": ["Titanium design", "Action button", "USB-C"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 67,
+        "shipping": "Free next-day shipping"
+      },
+      "category": "Electronics",
+      "brand": "Apple",
+      "tags": ["smartphone", "premium", "camera", "powerful"]
+    },
+    {
+      "id": "prod_011",
+      "title": "Sony WH-CH710N Wireless Headphones",
+      "description": "Affordable wireless headphones with noise cancellation and 35-hour battery life",
+      "price": {
+        "current": 149.99,
+        "original": 199.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.3,
+        "count": 567
+      },
+      "specifications": {
+        "batteryLife": "35 hours",
+        "noiseCancellation": "Yes",
+        "bluetooth": "4.2",
+        "weight": "220g",
+        "connectivity": "Bluetooth, 3.5mm jack",
+        "features": ["Quick Charge", "Touch Controls", "Ambient Sound"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 78,
+        "shipping": "Free shipping"
+      },
+      "category": "Electronics",
+      "brand": "Sony",
+      "tags": ["wireless", "noise-canceling", "bluetooth", "affordable"]
+    },
+    {
+      "id": "prod_012",
+      "title": "Jabra Elite 45h Wireless Headphones",
+      "description": "Lightweight on-ear headphones with 50-hour battery life and premium sound quality",
+      "price": {
+        "current": 129.99,
+        "original": 149.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.4,
+        "count": 423
+      },
+      "specifications": {
+        "batteryLife": "50 hours",
+        "noiseCancellation": "No",
+        "bluetooth": "5.0",
+        "weight": "130g",
+        "connectivity": "Bluetooth, 3.5mm jack",
+        "features": ["Foldable Design", "Voice Assistant", "Quick Connect"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 45,
+        "shipping": "Free shipping"
+      },
+      "category": "Electronics",
+      "brand": "Jabra",
+      "tags": ["wireless", "bluetooth", "lightweight", "affordable"]
+    },
+    {
+      "id": "prod_013",
+      "title": "Anker Soundcore Life Q30",
+      "description": "Hybrid active noise canceling headphones with 40-hour playtime and customizable sound",
+      "price": {
+        "current": 79.99,
+        "original": 99.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.2,
+        "count": 892
+      },
+      "specifications": {
+        "batteryLife": "40 hours",
+        "noiseCancellation": "Yes",
+        "bluetooth": "5.0",
+        "weight": "265g",
+        "connectivity": "Bluetooth, 3.5mm jack",
+        "features": ["Hybrid ANC", "Customizable Sound", "Quick Charge"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 156,
+        "shipping": "Free shipping"
+      },
+      "category": "Electronics",
+      "brand": "Anker",
+      "tags": ["wireless", "noise-canceling", "bluetooth", "budget"]
+    },
+    {
+      "id": "prod_014",
+      "title": "Sennheiser HD 350BT",
+      "description": "Wireless headphones with 30-hour battery life and voice assistant support",
+      "price": {
+        "current": 89.99,
+        "original": 119.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.1,
+        "count": 234
+      },
+      "specifications": {
+        "batteryLife": "30 hours",
+        "noiseCancellation": "No",
+        "bluetooth": "5.0",
+        "weight": "238g",
+        "connectivity": "Bluetooth, 3.5mm jack",
+        "features": ["Voice Assistant", "Foldable Design", "Touch Controls"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 67,
+        "shipping": "Free shipping"
+      },
+      "category": "Electronics",
+      "brand": "Sennheiser",
+      "tags": ["wireless", "bluetooth", "voice-assistant", "affordable"]
+    },
+    {
+      "id": "prod_015",
+      "title": "TaoTronics SoundSurge 90",
+      "description": "Active noise cancellation headphones with 35-hour playtime and quick charge feature",
+      "price": {
+        "current": 69.99,
+        "original": 89.99,
+        "currency": "USD"
+      },
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&h=300&fit=crop"
+      ],
+      "rating": {
+        "average": 4.0,
+        "count": 445
+      },
+      "specifications": {
+        "batteryLife": "35 hours",
+        "noiseCancellation": "Yes",
+        "bluetooth": "5.0",
+        "weight": "250g",
+        "connectivity": "Bluetooth, 3.5mm jack",
+        "features": ["Active ANC", "Quick Charge", "Foldable Design"]
+      },
+      "availability": {
+        "inStock": true,
+        "quantity": 89,
+        "shipping": "Free shipping"
+      },
+      "category": "Electronics",
+      "brand": "TaoTronics",
+      "tags": ["wireless", "noise-canceling", "bluetooth", "budget"]
+    }
+  ]
+} 
